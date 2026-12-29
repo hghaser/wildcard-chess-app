@@ -1,0 +1,13 @@
+{
+  "code": 5,
+  "name": "5.0",
+  "notes": "Check for updates from Settings.\nGuest packs: load your own guests and boss on this device.",
+  "android": {
+    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v5/Wildcard-Chess-Phone.apk",
+    "sha256": "0b2d894b5a84df3e63957a708d9a0f2036c3d7b3153a20c6490a404f94a2d91d"
+  },
+  "pc": {
+    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v5/Wildcard-Chess-PC.exe",
+    "sha256": "543b6bf2f1a1473aa5b0a10d048b20edadf995ffa71afefe9add13f9eacafb98"
+  }
+}
