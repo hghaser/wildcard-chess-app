@@ -1,13 +1,13 @@
 {
-  "code": 5,
-  "name": "5.0",
-  "notes": "Check for updates from Settings.\nGuest packs: load your own guests and boss on this device.",
+  "code": 12,
+  "name": "8.2",
+  "notes": "A real opening film with its own music.\nArrow buttons for the dodging games on phones, keyboard only on PC.\nText can no longer be selected by accident.\nPlay a friend online with a room code.\nGambit Run remade, an Arcade with seven minigames, a tournament clock and true bot ratings.",
   "android": {
-    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v5/Wildcard-Chess-Phone.apk",
-    "sha256": "0b2d894b5a84df3e63957a708d9a0f2036c3d7b3153a20c6490a404f94a2d91d"
+    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.2/Wildcard-Chess-Phone.apk",
+    "sha256": "b0f37b8d0da617951c0bfc41e9bf5b69ec1a0d49525e5cd9972d00010e293621"
   },
   "pc": {
-    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v5/Wildcard-Chess-PC.exe",
-    "sha256": "543b6bf2f1a1473aa5b0a10d048b20edadf995ffa71afefe9add13f9eacafb98"
+    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.2/Wildcard-Chess-PC.exe",
+    "sha256": "f5e37826ce0004167004a6ab07023993de23e3d989314e5479e5353e000a2ae0"
   }
 }
