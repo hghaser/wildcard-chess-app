@@ -1,13 +1,13 @@
 {
-  "code": 14,
-  "name": "8.4",
-  "notes": "In an online room you can now give your friend the characters he does not have.",
+  "code": 15,
+  "name": "8.5",
+  "notes": "You can hand your characters to a friend in a room, with a clearer message when a version is too old.\nSmall fixes for online rooms.",
   "android": {
-    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.4/Wildcard-Chess-Phone.apk",
-    "sha256": "b17dfc368d0aa41c4e4d8fb475cf1d2e4d6ec19bdb0962e261a5fe692576e528"
+    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.5/Wildcard-Chess-Phone.apk",
+    "sha256": "d56fdd31cf0bb813542c6d93636f50698d1b7e40f4562efdd92ca4edc68b49fe"
   },
   "pc": {
-    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.4/Wildcard-Chess-PC.exe",
-    "sha256": "8aae364e107ef6fd8d713198c2ad64439a3e719ffaa842b33f71eb340c28a5c2"
+    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.5/Wildcard-Chess-PC.exe",
+    "sha256": "735ef6332312ebf7dc7d9a3b0346cc4b1fabcb6fba5a9cb6c9095e60f153cf6c"
   }
 }
