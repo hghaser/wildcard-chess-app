@@ -4,10 +4,10 @@
   "notes": "Fixes the white screen on phones.\nThe intro now survives turning the phone.",
   "android": {
     "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.3/Wildcard-Chess-Phone.apk",
-    "sha256": "12aed38d78bf22c3d6622ef31a83d30c16b25402602196dcea2e655b662c1c05"
+    "sha256": "b016cb58fd369c2cae8cbc4fcb97ecc6d2c81e3d0d88972b0dcf946096fabeac"
   },
   "pc": {
     "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.3/Wildcard-Chess-PC.exe",
-    "sha256": "e0f2ce4743363d1ea078e6e77d795f5f462f33081918bad7d272f9a9d7730280"
+    "sha256": "e233b8042962704628afea0a7a0b62149669986f97f85e930c4903ce77081a60"
   }
 }
