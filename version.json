@@ -1,13 +1,13 @@
 {
-  "code": 13,
-  "name": "8.3",
-  "notes": "Fixes the white screen on phones.\nThe intro now survives turning the phone.",
+  "code": 14,
+  "name": "8.4",
+  "notes": "In an online room you can now give your friend the characters he does not have.",
   "android": {
-    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.3/Wildcard-Chess-Phone.apk",
-    "sha256": "b016cb58fd369c2cae8cbc4fcb97ecc6d2c81e3d0d88972b0dcf946096fabeac"
+    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.4/Wildcard-Chess-Phone.apk",
+    "sha256": "b17dfc368d0aa41c4e4d8fb475cf1d2e4d6ec19bdb0962e261a5fe692576e528"
   },
   "pc": {
-    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.3/Wildcard-Chess-PC.exe",
-    "sha256": "e233b8042962704628afea0a7a0b62149669986f97f85e930c4903ce77081a60"
+    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.4/Wildcard-Chess-PC.exe",
+    "sha256": "8aae364e107ef6fd8d713198c2ad64439a3e719ffaa842b33f71eb340c28a5c2"
   }
 }
