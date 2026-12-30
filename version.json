@@ -1,13 +1,13 @@
 {
-  "code": 12,
-  "name": "8.2",
-  "notes": "A real opening film with its own music.\nArrow buttons for the dodging games on phones, keyboard only on PC.\nText can no longer be selected by accident.\nPlay a friend online with a room code.\nGambit Run remade, an Arcade with seven minigames, a tournament clock and true bot ratings.",
+  "code": 13,
+  "name": "8.3",
+  "notes": "Fixes the white screen on phones.\nThe intro now survives turning the phone.",
   "android": {
-    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.2/Wildcard-Chess-Phone.apk",
-    "sha256": "b0f37b8d0da617951c0bfc41e9bf5b69ec1a0d49525e5cd9972d00010e293621"
+    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.3/Wildcard-Chess-Phone.apk",
+    "sha256": "12aed38d78bf22c3d6622ef31a83d30c16b25402602196dcea2e655b662c1c05"
   },
   "pc": {
-    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.2/Wildcard-Chess-PC.exe",
-    "sha256": "f5e37826ce0004167004a6ab07023993de23e3d989314e5479e5353e000a2ae0"
+    "url": "https://raw.githubusercontent.com/hghaser/wildcard-chess-app/main/v8.3/Wildcard-Chess-PC.exe",
+    "sha256": "e0f2ce4743363d1ea078e6e77d795f5f462f33081918bad7d272f9a9d7730280"
   }
 }
